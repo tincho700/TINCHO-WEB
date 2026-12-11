@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 <head>
@@ -39,36 +40,62 @@
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
 
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       background: #080B09;
       color: #F4F7F2;
       font-family: 'Inter', sans-serif;
     }
+
     .material-symbols-outlined {
       display: inline-block;
       line-height: 1;
       vertical-align: middle;
       font-size: 24px;
     }
-    .text-balance { text-wrap: balance; }
-    .text-pretty { text-wrap: pretty; }
-    section[id] { scroll-margin-top: 90px; }
-    .site-header { backdrop-filter: blur(12px); }
+
+    .text-balance {
+      text-wrap: balance;
+    }
+
+    .text-pretty {
+      text-wrap: pretty;
+    }
+
+    section[id] {
+      scroll-margin-top: 90px;
+    }
+
+    .site-header {
+      backdrop-filter: blur(12px);
+    }
+
     .service-card img {
       transition: transform .5s ease;
     }
+
     .service-card:hover img {
       transform: scale(1.035);
     }
-    a:focus-visible, button:focus-visible {
+
+    a:focus-visible,
+    button:focus-visible {
       outline: 2px solid #B6FF00;
       outline-offset: 4px;
     }
+
     @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
         transition-duration: .01ms !important;
         animation-duration: .01ms !important;
       }
@@ -82,13 +109,19 @@
 
     <!-- NAVEGACIÓN -->
     <header class="site-header sticky top-0 z-50 bg-background/95 border-b border-outline">
-      <div class="max-w-[1200px] mx-auto px-5 lg:px-6 h-16 lg:h-20 flex items-center justify-between gap-3">
+      <div class="max-w-[1200px] mx-auto px-5 lg:px-6 h-20 lg:h-24 flex items-center justify-between gap-3">
 
         <a href="#inicio" class="flex items-center gap-3 shrink-0" aria-label="TinchO, inicio">
-          <img src="assets/logo.svg" alt="Logo TinchO" class="w-10 h-10 object-contain">
+          <img
+            src="assets/logo.svg"
+            alt="Logo TinchO"
+            class="w-12 h-12 lg:w-16 lg:h-16 object-contain">
+
           <span class="flex flex-col">
-            <span class="font-headline text-xl font-semibold leading-none">TinchO</span>
-            <span class="font-label text-[10px] text-on-surface-variant uppercase tracking-widest mt-1">SOLUCIONES TECNOLÓGICAS</span>
+            <span class="font-headline text-2xl lg:text-3xl font-bold leading-none tracking-tight">TinchO</span>
+            <span class="font-label text-[9px] lg:text-[10px] text-on-surface-variant uppercase tracking-widest mt-1.5">
+              SOLUCIONES TECNOLÓGICAS
+            </span>
           </span>
         </a>
 
@@ -102,21 +135,28 @@
         <div class="flex items-center gap-2">
           <a
             href="https://wa.me/5493513609080?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20TinchO%20y%20quer%C3%ADa%20hacer%20una%20consulta."
-            target="_blank" rel="noopener noreferrer"
+            target="_blank"
+            rel="noopener noreferrer"
             class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-4 lg:px-5 py-2.5 text-sm font-semibold hover:opacity-90 transition-opacity">
             <span class="material-symbols-outlined">chat</span>
             <span>WhatsApp</span>
           </a>
 
-          <button id="mobile-menu-btn" type="button"
-            aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-nav-drawer"
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
             class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-secondary text-on-surface border border-outline">
             <span id="mobile-menu-icon" class="material-symbols-outlined">menu</span>
           </button>
         </div>
       </div>
 
-      <nav id="mobile-nav-drawer" aria-label="Menú móvil"
+      <nav
+        id="mobile-nav-drawer"
+        aria-label="Menú móvil"
         class="hidden lg:hidden border-t border-outline bg-surface px-5 py-4 flex-col gap-3">
         <a href="#inicio" class="mobile-nav-link py-2 text-sm font-semibold">Inicio</a>
         <a href="#servicios" class="mobile-nav-link py-2 text-sm text-on-surface-variant">Servicios</a>
@@ -146,8 +186,10 @@
             </p>
 
             <div class="w-full sm:w-auto pt-2">
-              <a href="https://wa.me/5493513609080?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20TinchO%20y%20quer%C3%ADa%20hacer%20una%20consulta."
-                target="_blank" rel="noopener noreferrer"
+              <a
+                href="https://wa.me/5493513609080?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20TinchO%20y%20quer%C3%ADa%20hacer%20una%20consulta."
+                target="_blank"
+                rel="noopener noreferrer"
                 class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-6 py-3.5 font-semibold hover:opacity-90 transition-opacity">
                 <span class="material-symbols-outlined">chat</span>
                 Consultame por WhatsApp
@@ -158,8 +200,8 @@
           <div class="lg:col-span-6">
             <div class="bg-surface border border-outline rounded-xl overflow-hidden aspect-[4/3]">
               <img
-                src="https://lh3.googleusercontent.com/aida/ALJJyrAKPmS5bIRl_eCp65WuARl4X27TOUOzOrfBMuU1YUokHlLJ1Aaw_z9_DfmJC3vDunk0q91IH-DP8ueilATNwC-jOuQDgzshB4IDKnAJTqgbR1cqtSIOSb0VZrpxoQkUjITbfp6IQ_FaR1RMKyGObFg8X3dzCV4pEy8-Zei9TJ-5YnorejYbJ7FFhrhrnG_mxypGkiDZ0sj14GvMyG8caZf6mlR11wEPWRe-fkm8Nn0qTTlhvQvhV47w"
-                alt="Mesa de trabajo técnico TinchO con equipamiento informático y herramientas de precisión"
+                src="assets/equipos.jpg"
+                alt="Equipamiento informático y tecnología"
                 class="w-full h-full object-cover">
             </div>
           </div>
@@ -169,6 +211,7 @@
 
       <!-- SERVICIOS -->
       <section id="servicios" class="max-w-[1200px] mx-auto px-5 lg:px-6 py-12 lg:py-16 border-t border-outline">
+
         <div class="mb-6 lg:mb-10">
           <span class="text-sm text-primary uppercase tracking-wider font-semibold">Servicios</span>
           <h2 class="font-headline text-[28px] leading-tight lg:text-4xl font-semibold mt-2 text-balance">
@@ -180,45 +223,61 @@
 
           <article class="service-card bg-surface border border-outline rounded-xl overflow-hidden flex flex-col">
             <div class="aspect-[4/3] overflow-hidden bg-surface-secondary">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAp-W6qiS9R1aYIHiVFy8fL-KG_Z3lgC0gnbT0e7LmWiTXcdQcsWpLVUWaoPhTIji72WQ6BrLC0FAgZH5depU7Yv_ktNtqAJsvVER0_gb6fsRaRFogadtO6WHf-0Um9NVMwKYRoI9CAyov-j5tymr1dTZxy5BwXgRNJe6fI7ZRcs3cYws8mSN-IfAhRys-EgPYALVCp4q06ES2fJXefzPbMnwx-r_p_aHiucrUaKaR8sQb8tqvMYslEAUvz-T0"
-                alt="Servicio técnico de PC y Notebooks" class="w-full h-full object-cover">
+              <img
+                src="assets/servicio-tecnico.jpg"
+                alt="Servicio técnico de PC y Notebooks"
+                class="w-full h-full object-cover">
             </div>
             <div class="p-5 lg:p-6">
               <h3 class="font-headline text-xl font-semibold">PC y Notebooks</h3>
-              <p class="text-sm leading-6 text-on-surface-variant mt-2">Diagnóstico, reparación, mantenimiento y optimización de equipos.</p>
+              <p class="text-sm leading-6 text-on-surface-variant mt-2">
+                Diagnóstico, reparación, mantenimiento y optimización de equipos.
+              </p>
             </div>
           </article>
 
           <article class="service-card bg-surface border border-outline rounded-xl overflow-hidden flex flex-col">
             <div class="aspect-[4/3] overflow-hidden bg-surface-secondary">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCu2CpqD9mVRob0BgmymdszijxZtQ4icvX-ZinPX5rdaL6glVbr0d_sLMDe3IxBISyuYp9JMaE9siTnvSgnLr02DnCFNs-Oo9Zhcnddb_LlDhIBUHYcjTlzqhtfAv4wLP9m7g-Ex3ow54Ko10G4LPsXvaukuHoluHR7Qb36bJqAN0P-QTcGyo0yw0PFCUCPuy2s9HNzarfkSwyLGcFWex72e7v8IuehcRj96MUCABtg2hVn1b3NNGxwe7DETsbs4fXj2w"
-                alt="Instalación de cámaras de seguridad" class="w-full h-full object-cover">
+              <img
+                src="assets/seguridad.jpg"
+                alt="Instalación de cámaras de seguridad"
+                class="w-full h-full object-cover">
             </div>
             <div class="p-5 lg:p-6">
               <h3 class="font-headline text-xl font-semibold">Cámaras de seguridad</h3>
-              <p class="text-sm leading-6 text-on-surface-variant mt-2">Instalación y configuración de sistemas de videovigilancia.</p>
+              <p class="text-sm leading-6 text-on-surface-variant mt-2">
+                Instalación y configuración de sistemas de videovigilancia.
+              </p>
             </div>
           </article>
 
           <article class="service-card bg-surface border border-outline rounded-xl overflow-hidden flex flex-col">
             <div class="aspect-[4/3] overflow-hidden bg-surface-secondary">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5z4P3GhWqpcORq1KR1A0eldz6SecwiZCy8rcCiSLRf03C5Pd74riBWMd3FkrN8uSXhBIAsn8nI9fcT4WKnogruKXHMIxKhNxORhIaQLLbII-Y7DsTEHZM5NrUnrcckK-Rmg5jsm-dS5ZpYlQGFtHWB8WYwiv9_dK1rWcG4G0MH6qYCqOpXZ5BTfxwpLUftW0k5Odqbw97RddExJ3_j6ULw6OuJQxX8VvDzIICtS84-CuTmiFuAqlfx4P8F8Q7Wg"
-                alt="Asesoramiento y soluciones para celulares" class="w-full h-full object-cover">
+              <img
+                src="assets/equipos.jpg"
+                alt="Asesoramiento y soluciones para celulares"
+                class="w-full h-full object-cover">
             </div>
             <div class="p-5 lg:p-6">
               <h3 class="font-headline text-xl font-semibold">Celulares</h3>
-              <p class="text-sm leading-6 text-on-surface-variant mt-2">Asesoramiento y soluciones para dispositivos móviles.</p>
+              <p class="text-sm leading-6 text-on-surface-variant mt-2">
+                Asesoramiento y soluciones para dispositivos móviles.
+              </p>
             </div>
           </article>
 
           <article class="service-card bg-surface border border-outline rounded-xl overflow-hidden flex flex-col">
             <div class="aspect-[4/3] overflow-hidden bg-surface-secondary">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmkXKM5AUYT3K4FtHAwvHoVNwEQxoLiCKOHe1WiJpJqTPh6d_JgJ3ZqDpqNKjqNz1VEGbIvUV-RBrJJyb_KihYQAGnlBYbVOo9OyILIaen0_EsMRwkni6JGSblZ_gigmVQCj2K4sSdDJdO3bdAC3xP6GqMMhRvqVDNvRmywB6qr-_Ktg9quZswJjjFyhzTjEpX6qjotuXDC_OdNx67hC4GePd5wUc78lCzct1LZX8qcCz-zLvTx0bngd9q1WbTZA"
-                alt="Configuración de redes y Wi-Fi" class="w-full h-full object-cover">
+              <img
+                src="assets/redes.jpg"
+                alt="Configuración de redes y Wi-Fi"
+                class="w-full h-full object-cover">
             </div>
             <div class="p-5 lg:p-6">
               <h3 class="font-headline text-xl font-semibold">Redes y Wi-Fi</h3>
-              <p class="text-sm leading-6 text-on-surface-variant mt-2">Conectividad, configuración y soluciones para hogares y comercios.</p>
+              <p class="text-sm leading-6 text-on-surface-variant mt-2">
+                Conectividad, configuración y soluciones para hogares y comercios.
+              </p>
             </div>
           </article>
 
@@ -227,6 +286,7 @@
 
       <!-- PRODUCTOS -->
       <section id="productos" class="max-w-[1200px] mx-auto px-5 lg:px-6 py-12 lg:py-16 border-t border-outline">
+
         <div class="mb-6 lg:mb-10">
           <span class="text-sm text-primary uppercase tracking-wider font-semibold">Productos</span>
           <h2 class="font-headline text-[28px] leading-tight lg:text-4xl font-semibold mt-2 text-balance">
@@ -241,7 +301,9 @@
               <span class="material-symbols-outlined text-on-primary-muted">laptop_mac</span>
             </div>
             <h3 class="font-headline text-xl font-semibold">Computadoras y notebooks</h3>
-            <p class="text-sm leading-6 text-on-surface-variant">Equipos para trabajar, estudiar, jugar y disfrutar.</p>
+            <p class="text-sm leading-6 text-on-surface-variant">
+              Equipos para trabajar, estudiar, jugar y disfrutar.
+            </p>
           </article>
 
           <article class="bg-surface border border-outline rounded-xl p-5 lg:p-6 flex flex-col gap-4 hover:bg-surface-secondary transition-colors">
@@ -249,7 +311,9 @@
               <span class="material-symbols-outlined text-on-primary-muted">memory</span>
             </div>
             <h3 class="font-headline text-xl font-semibold">Componentes y mejoras</h3>
-            <p class="text-sm leading-6 text-on-surface-variant">Memorias, discos, placas y actualizaciones.</p>
+            <p class="text-sm leading-6 text-on-surface-variant">
+              Memorias, discos, placas y actualizaciones.
+            </p>
           </article>
 
           <article class="bg-surface border border-outline rounded-xl p-5 lg:p-6 flex flex-col gap-4 hover:bg-surface-secondary transition-colors">
@@ -257,7 +321,9 @@
               <span class="material-symbols-outlined text-on-primary-muted">keyboard</span>
             </div>
             <h3 class="font-headline text-xl font-semibold">Accesorios tecnológicos</h3>
-            <p class="text-sm leading-6 text-on-surface-variant">Periféricos, conectividad y accesorios.</p>
+            <p class="text-sm leading-6 text-on-surface-variant">
+              Periféricos, conectividad y accesorios.
+            </p>
           </article>
 
         </div>
@@ -265,21 +331,27 @@
 
       <!-- DIFERENCIA TINCHO -->
       <section id="diferencia" class="max-w-[1200px] mx-auto px-5 lg:px-6 py-12 lg:py-16 border-t border-outline">
+
         <div class="bg-surface border border-outline rounded-2xl p-5 md:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
 
           <div class="lg:col-span-5">
             <div class="aspect-[4/3] rounded-xl overflow-hidden border border-outline bg-surface-secondary">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDYP-8HY827iDx0sk_d8rM5cYvw5mYqcuGAnXB00CCG8t_Q8ZP3vXps85Nka7sY_UnnSQXuto-oFbYihbDJB48ietnuFD5JagPS-8yFV9nB5DbrYvP0RgdwRmEWTBeAIzlmBu0mIuzxPQqwC1xUVc_8DtLPlm5zEqpV1g8oXwAvFZn3enKUjApurqD_aRUX7W1IRbclUOPVl2asNzdgWHoh1uyZMW_8f9SurjfuFieLZ7VekjMwHoDR_tXKAPQh6A"
-                alt="Atención directa y personalizada de TinchO en su mesa técnica"
+              <img
+                src="assets/servicio-tecnico.jpg"
+                alt="Atención directa y personalizada de TinchO"
                 class="w-full h-full object-cover">
             </div>
           </div>
 
           <div class="lg:col-span-7 flex flex-col gap-4">
-            <span class="text-sm text-primary uppercase tracking-wider font-semibold">Diferencia TinchO</span>
+            <span class="text-sm text-primary uppercase tracking-wider font-semibold">
+              Diferencia TinchO
+            </span>
+
             <h2 class="font-headline text-[28px] leading-tight lg:text-4xl font-semibold text-balance">
               No hablás con una empresa. Hablás conmigo.
             </h2>
+
             <p class="text-[15px] leading-6 lg:text-lg lg:leading-7 text-on-surface-variant max-w-prose">
               Detrás de TinchO hay una persona que escucha, entiende y busca la mejor solución para cada necesidad.
             </p>
@@ -290,21 +362,30 @@
 
       <!-- CONTACTO -->
       <section id="contacto" class="max-w-[1200px] mx-auto px-5 lg:px-6 py-12 lg:py-16 border-t border-outline">
+
         <div class="bg-surface-secondary border border-outline rounded-2xl p-6 md:px-10 md:py-14 flex flex-col items-start md:items-center md:text-center gap-5 lg:gap-6">
-          <span class="text-sm text-primary uppercase tracking-wider font-semibold">Contacto directo</span>
+
+          <span class="text-sm text-primary uppercase tracking-wider font-semibold">
+            Contacto directo
+          </span>
+
           <h2 class="font-headline text-[28px] leading-tight lg:text-4xl font-semibold text-balance">
             ¿En qué puedo ayudarte?
           </h2>
+
           <p class="text-[15px] leading-6 lg:text-lg lg:leading-7 text-on-surface-variant max-w-prose">
             Contame qué necesitás. Hablemos directamente y encontremos juntos la mejor solución.
           </p>
 
-          <a href="https://wa.me/5493513609080?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20TinchO%20y%20quer%C3%ADa%20hacer%20una%20consulta."
-            target="_blank" rel="noopener noreferrer"
+          <a
+            href="https://wa.me/5493513609080?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20TinchO%20y%20quer%C3%ADa%20hacer%20una%20consulta."
+            target="_blank"
+            rel="noopener noreferrer"
             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-7 py-4 font-semibold hover:opacity-90 transition-opacity">
             <span class="material-symbols-outlined">chat</span>
             Escribime por WhatsApp
           </a>
+
         </div>
       </section>
 
@@ -315,6 +396,11 @@
       <div class="max-w-[1200px] mx-auto px-5 lg:px-6 py-6 lg:py-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
 
         <div class="flex items-center gap-3">
+          <img
+            src="assets/logo.svg"
+            alt=""
+            class="w-9 h-9 object-contain">
+
           <span class="font-headline font-semibold">TinchO</span>
           <span class="text-sm text-on-surface-variant">· Tecnología en buenas manos.</span>
         </div>
@@ -345,7 +431,10 @@
         drawer.classList.remove('flex');
         btn.setAttribute('aria-expanded', 'false');
         btn.setAttribute('aria-label', 'Abrir menú');
-        if (icon) icon.textContent = 'menu';
+
+        if (icon) {
+          icon.textContent = 'menu';
+        }
       }
 
       btn.addEventListener('click', function () {
@@ -358,7 +447,10 @@
           drawer.classList.add('flex');
           btn.setAttribute('aria-expanded', 'true');
           btn.setAttribute('aria-label', 'Cerrar menú');
-          if (icon) icon.textContent = 'close';
+
+          if (icon) {
+            icon.textContent = 'close';
+          }
         }
       });
 
@@ -367,11 +459,12 @@
       });
 
       window.addEventListener('resize', function () {
-        if (window.innerWidth >= 1024) closeMenu();
+        if (window.innerWidth >= 1024) {
+          closeMenu();
+        }
       });
     })();
   </script>
 
 </body>
 </html>
-```
