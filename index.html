@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080b09">
   <meta name="description" content="TinchO Soluciones Tecnológicas. Servicio técnico, venta de equipos y asesoramiento. Tecnología en buenas manos.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
   <title>TinchO | Soluciones Tecnológicas</title>
 
   <style>
@@ -48,28 +49,51 @@
     }
 
     .nav {
-      min-height: 78px;
+      min-height: 82px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 24px;
     }
 
+    /* IDENTIDAD TINCHO */
+
     .brand {
-      font-size: 31px;
-      font-weight: 900;
-      letter-spacing: -1.5px;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      flex-shrink: 0;
     }
 
-    .brand span { color: var(--green); }
+    .brand-symbol {
+      width: 55px;
+      height: 55px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
 
-    .brand small {
+    .brand-copy {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-name {
+      font-size: 30px;
+      font-weight: 900;
+      letter-spacing: -1.5px;
+      color: var(--white);
+    }
+
+    .brand-name span { color: var(--green); }
+
+    .brand-copy small {
       display: block;
       font-size: 9px;
-      letter-spacing: 3px;
+      letter-spacing: 2px;
       color: var(--muted);
       font-weight: 600;
-      margin-top: -5px;
+      margin-top: 5px;
     }
 
     nav {
@@ -295,8 +319,26 @@
     .footer-inner {
       display: flex;
       justify-content: space-between;
+      align-items: center;
       gap: 20px;
       flex-wrap: wrap;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .footer-symbol {
+      width: 32px;
+      height: 32px;
+      object-fit: contain;
+    }
+
+    .footer-brand strong {
+      color: var(--white);
+      font-size: 16px;
     }
 
     @media (max-width: 850px) {
@@ -305,16 +347,48 @@
     }
 
     @media (max-width: 600px) {
-      .nav { min-height: 70px; flex-wrap: wrap; padding: 12px 0; }
-      nav { width: 100%; justify-content: space-between; gap: 12px; font-size: 12px; }
+      .nav {
+        min-height: 70px;
+        flex-wrap: wrap;
+        padding: 12px 0;
+      }
+
+      .brand-symbol {
+        width: 46px;
+        height: 46px;
+      }
+
+      .brand-name { font-size: 26px; }
+
+      .brand-copy small {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+      }
+
+      nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 12px;
+      }
+
       .nav-cta { display: none; }
+
       .hero { min-height: 510px; padding: 70px 0; }
       h1 { letter-spacing: -2px; }
       .hero p { font-size: 16px; }
       section { padding: 65px 0; }
-      .services-grid, .products-grid, .about-grid { grid-template-columns: 1fr; }
+
+      .services-grid, .products-grid, .about-grid {
+        grid-template-columns: 1fr;
+      }
+
       .about-highlight { padding: 26px; }
-      .footer-inner { flex-direction: column; }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
     }
   </style>
 </head>
@@ -323,8 +397,13 @@
 
   <header>
     <div class="container nav">
-      <a class="brand" href="#inicio">Tinch<span>O</span>
-        <small>SOLUCIONES TECNOLÓGICAS</small>
+
+      <a class="brand" href="#inicio" aria-label="TinchO - Inicio">
+        <img src="assets/logo.svg" alt="" class="brand-symbol">
+        <span class="brand-copy">
+          <span class="brand-name">Tinch<span>O</span></span>
+          <small>SOLUCIONES TECNOLÓGICAS</small>
+        </span>
       </a>
 
       <nav aria-label="Navegación principal">
@@ -457,7 +536,10 @@
 
   <footer>
     <div class="container footer-inner">
-      <div><strong>TinchO</strong> · Soluciones Tecnológicas</div>
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="" class="footer-symbol">
+        <div><strong>TinchO</strong> · Soluciones Tecnológicas</div>
+      </div>
       <div>Tecnología en buenas manos.</div>
     </div>
   </footer>
