@@ -12,26 +12,34 @@
     :root {
       --bg: #080b09;
       --surface: #111713;
-      --surface-2: #171f19;
+      --surface2: #171f19;
       --green: #b6ff00;
-      --green-soft: #8fc900;
-      --white: #f4f6f2;
+      --white: #f4f7f2;
       --muted: #a5aea5;
-      --line: rgba(182,255,0,.16);
+      --border: rgba(182, 255, 0, 0.15);
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
-      font-family: Arial, Helvetica, sans-serif;
       background: var(--bg);
       color: var(--white);
+      font-family: Arial, Helvetica, sans-serif;
       line-height: 1.6;
     }
 
-    a { color: inherit; text-decoration: none; }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
     .container {
       width: min(1120px, 90%);
@@ -41,14 +49,14 @@
     header {
       position: sticky;
       top: 0;
-      z-index: 10;
-      background: rgba(8,11,9,.94);
+      z-index: 100;
+      background: rgba(8, 11, 9, 0.94);
       backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--line);
+      border-bottom: 1px solid var(--border);
     }
 
     .nav {
-      min-height: 82px;
+      min-height: 78px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -58,424 +66,291 @@
     .brand {
       display: flex;
       align-items: center;
-      gap: 11px;
-      flex-shrink: 0;
+      gap: 12px;
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: 1px;
     }
 
-    .brand-symbol {
-      width: 55px;
-      height: 55px;
+    .brand img {
+      width: 45px;
+      height: 45px;
       object-fit: contain;
-      flex-shrink: 0;
     }
 
-    .brand-copy {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.1;
+    .brand span {
+      color: var(--green);
     }
 
-    .brand-name {
-      font-size: 30px;
-      font-weight: 900;
-      letter-spacing: -1.5px;
-      color: var(--white);
-    }
-
-    .brand-name span { color: var(--green); }
-
-    .brand-copy small {
+    .brand small {
       display: block;
+      color: var(--muted);
       font-size: 9px;
       letter-spacing: 2px;
-      color: var(--muted);
-      font-weight: 600;
-      margin-top: 5px;
+      font-weight: 500;
     }
 
     nav {
       display: flex;
-      gap: 28px;
       align-items: center;
+      gap: 28px;
       font-size: 14px;
       color: var(--muted);
     }
 
-    nav a:hover { color: var(--green); }
-
-    .nav-cta, .button {
-      display: inline-block;
-      background: var(--green);
-      color: #101509;
-      padding: 12px 20px;
-      border-radius: 7px;
-      font-weight: 800;
-      font-size: 14px;
-      transition: .2s ease;
+    nav a:hover {
+      color: var(--green);
     }
 
-    .nav-cta:hover, .button:hover {
-      background: #d0ff55;
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 22px;
+      border-radius: 7px;
+      background: var(--green);
+      color: #10150b;
+      font-weight: 800;
+      font-size: 14px;
+      transition: 0.2s ease;
+    }
+
+    .btn:hover {
       transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(182, 255, 0, 0.2);
     }
 
     .hero {
-      min-height: 590px;
-      display: flex;
-      align-items: center;
-      padding: 90px 0;
+      padding: 105px 0 95px;
       background:
-        radial-gradient(ellipse at 82% 45%, rgba(126,190,0,.13), transparent 34%),
-        linear-gradient(120deg, #080b09 45%, #101810);
-      border-bottom: 1px solid var(--line);
+        radial-gradient(ellipse at 75% 35%, rgba(182,255,0,0.09), transparent 40%),
+        linear-gradient(135deg, #080b09, #101812);
     }
-
-    .hero-content { max-width: 720px; }
 
     .eyebrow {
       color: var(--green);
-      text-transform: uppercase;
-      letter-spacing: 3px;
       font-size: 12px;
       font-weight: 800;
-      margin-bottom: 22px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
     }
 
     h1 {
+      max-width: 760px;
       font-size: clamp(42px, 7vw, 76px);
-      line-height: 1.04;
-      letter-spacing: -3px;
-      margin-bottom: 24px;
+      line-height: 1.05;
+      letter-spacing: -2px;
+      margin-bottom: 25px;
     }
 
-    h1 span { color: var(--green); }
+    h1 span {
+      color: var(--green);
+    }
 
     .hero p {
+      max-width: 620px;
       color: var(--muted);
       font-size: 18px;
-      max-width: 590px;
       margin-bottom: 32px;
     }
 
-    .hero-note {
-      margin-top: 24px;
-      color: #d6ddd4;
-      font-size: 13px;
+    .section {
+      padding: 85px 0;
     }
 
-    section { padding: 88px 0; }
-
-    .section-heading {
-      margin-bottom: 38px;
-      max-width: 650px;
+    .section-title {
+      margin-bottom: 42px;
     }
 
-    .section-heading h2 {
-      font-size: clamp(30px, 4vw, 43px);
-      letter-spacing: -1.5px;
+    .section-title h2 {
+      font-size: clamp(30px, 4vw, 42px);
       margin-bottom: 12px;
     }
 
-    .section-heading h2 span { color: var(--green); }
-
-    .section-heading p { color: var(--muted); }
-
-    /* GALERÍA DE IMÁGENES */
-
-    .visual-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-      margin-bottom: 38px;
+    .section-title h2 span {
+      color: var(--green);
     }
 
-    .visual-card {
-      position: relative;
-      height: 220px;
+    .section-title p {
+      color: var(--muted);
+      max-width: 650px;
+    }
+
+    .services,
+    .products {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .products {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
       overflow: hidden;
-      border-radius: 12px;
-      border: 1px solid var(--line);
-      background: var(--surface);
-      isolation: isolate;
-      transition: .25s ease;
+      transition: 0.25s ease;
     }
 
-    .visual-card:hover {
+    .item:hover {
       transform: translateY(-5px);
-      border-color: rgba(182,255,0,.65);
+      border-color: rgba(182, 255, 0, 0.5);
     }
 
-    .visual-card img {
+    .item img {
+      display: block;
       width: 100%;
-      height: 100%;
-      display: block;
+      height: 190px;
       object-fit: cover;
-      transition: transform .4s ease;
+      background: var(--surface2);
     }
 
-    .visual-card:hover img {
-      transform: scale(1.06);
+    .item-content {
+      padding: 22px;
     }
 
-    .visual-card::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(
-        to top,
-        rgba(5,9,6,.95) 0%,
-        rgba(5,9,6,.35) 45%,
-        transparent 100%
-      );
-      z-index: 1;
-    }
-
-    .visual-caption {
-      position: absolute;
-      z-index: 2;
-      left: 17px;
-      right: 12px;
-      bottom: 15px;
-      color: var(--white);
-      font-size: 15px;
-      font-weight: 800;
-      line-height: 1.3;
-    }
-
-    .visual-caption span {
-      display: block;
-      color: var(--green);
-      font-size: 10px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      margin-bottom: 5px;
-    }
-
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-    }
-
-    .service-card, .product-card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 27px 23px;
-      transition: .2s ease;
-    }
-
-    .service-card:hover, .product-card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(182,255,0,.55);
-    }
-
-    .service-icon {
-      width: 45px;
-      height: 45px;
-      border-radius: 10px;
-      display: grid;
-      place-items: center;
-      background: rgba(182,255,0,.1);
-      color: var(--green);
-      font-size: 23px;
-      margin-bottom: 22px;
-    }
-
-    .service-card h3, .product-card h3 {
+    .item h3 {
       font-size: 18px;
-      margin-bottom: 10px;
+      margin-bottom: 9px;
     }
 
-    .service-card p, .product-card p {
+    .item p {
       color: var(--muted);
       font-size: 14px;
     }
 
-    .products {
-      background: #0d120e;
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .products-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-
-    .product-card { background: var(--surface-2); }
-
-    .product-card .number {
-      color: var(--green);
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 2px;
-      margin-bottom: 18px;
+    .about {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
     }
 
     .about-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 60px;
+      gap: 55px;
       align-items: center;
     }
 
-    .about-copy h2 {
-      font-size: clamp(30px, 4vw, 43px);
-      line-height: 1.15;
-      letter-spacing: -1px;
+    .about h2 {
+      font-size: clamp(30px, 4vw, 42px);
+      line-height: 1.2;
       margin-bottom: 22px;
     }
 
-    .about-copy h2 span { color: var(--green); }
-
-    .about-copy p {
-      color: var(--muted);
-      margin-bottom: 15px;
-    }
-
-    .about-highlight {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 34px;
-    }
-
-    .about-highlight .mark {
+    .about h2 span {
       color: var(--green);
-      font-size: 42px;
-      line-height: 1;
-      margin-bottom: 18px;
     }
 
-    .about-highlight p {
+    .about p {
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .highlight {
+      padding: 30px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface2);
+    }
+
+    .highlight strong {
+      color: var(--green);
       font-size: 21px;
-      font-weight: 700;
-      line-height: 1.45;
+      display: block;
+      margin-bottom: 12px;
     }
 
     .contact {
-      background:
-        radial-gradient(ellipse at 50% 100%, rgba(126,190,0,.12), transparent 55%),
-        #0d120e;
       text-align: center;
-      border-top: 1px solid var(--line);
+      padding: 90px 0;
+      background:
+        radial-gradient(ellipse at center, rgba(182,255,0,0.08), transparent 65%);
     }
 
     .contact h2 {
       font-size: clamp(32px, 5vw, 48px);
-      letter-spacing: -1.5px;
-      margin-bottom: 16px;
+      margin-bottom: 15px;
     }
 
-    .contact h2 span { color: var(--green); }
+    .contact h2 span {
+      color: var(--green);
+    }
 
     .contact p {
       color: var(--muted);
-      max-width: 580px;
       margin: 0 auto 28px;
+      max-width: 600px;
     }
 
     footer {
+      border-top: 1px solid var(--border);
       padding: 28px 0;
-      border-top: 1px solid var(--line);
       color: var(--muted);
       font-size: 13px;
     }
 
-    .footer-inner {
+    .footer-content {
       display: flex;
+      align-items: center;
       justify-content: space-between;
-      align-items: center;
       gap: 20px;
-      flex-wrap: wrap;
     }
 
-    .footer-brand {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-    }
-
-    .footer-symbol {
-      width: 32px;
-      height: 32px;
-      object-fit: contain;
-    }
-
-    .footer-brand strong {
-      color: var(--white);
-      font-size: 16px;
+    .footer-content span {
+      color: var(--green);
     }
 
     @media (max-width: 850px) {
-      .services-grid { grid-template-columns: repeat(2, 1fr); }
-      .visual-grid { grid-template-columns: repeat(2, 1fr); }
-      .about-grid { gap: 30px; }
+      .services {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
     }
 
-    @media (max-width: 600px) {
+    @media (max-width: 650px) {
       .nav {
-        min-height: 70px;
+        padding: 13px 0;
         flex-wrap: wrap;
-        padding: 12px 0;
-      }
-
-      .brand-symbol {
-        width: 46px;
-        height: 46px;
-      }
-
-      .brand-name { font-size: 26px; }
-
-      .brand-copy small {
-        font-size: 8px;
-        letter-spacing: 1.5px;
       }
 
       nav {
+        order: 3;
         width: 100%;
         justify-content: space-between;
-        gap: 12px;
+        gap: 10px;
         font-size: 12px;
       }
 
-      .nav-cta { display: none; }
+      .nav > .btn {
+        padding: 10px 13px;
+        font-size: 12px;
+      }
 
-      .hero { min-height: 510px; padding: 70px 0; }
-      h1 { letter-spacing: -2px; }
-      .hero p { font-size: 16px; }
-      section { padding: 65px 0; }
+      .hero {
+        padding: 75px 0;
+      }
 
-      .services-grid, .products-grid, .about-grid {
+      .services,
+      .products {
         grid-template-columns: 1fr;
       }
 
-      .visual-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 10px;
+      .item img {
+        height: 220px;
       }
 
-      .visual-card {
-        height: 175px;
-      }
-
-      .visual-caption {
-        left: 11px;
-        bottom: 11px;
-        font-size: 12px;
-      }
-
-      .visual-caption span {
-        font-size: 9px;
-      }
-
-      .about-highlight { padding: 26px; }
-
-      .footer-inner {
+      .footer-content {
         flex-direction: column;
-        align-items: flex-start;
+        text-align: center;
       }
     }
   </style>
@@ -485,202 +360,182 @@
 
   <header>
     <div class="container nav">
-
-      <a class="brand" href="#inicio" aria-label="TinchO - Inicio">
-        <img src="assets/logo.svg" alt="" class="brand-symbol">
-        <span class="brand-copy">
-          <span class="brand-name">Tinch<span>O</span></span>
+      <a href="#inicio" class="brand">
+        <img src="assets/logo.svg" alt="Logo TinchO">
+        <div>
+          Tinch<span>O</span>
           <small>SOLUCIONES TECNOLÓGICAS</small>
-        </span>
+        </div>
       </a>
 
-      <nav aria-label="Navegación principal">
+      <nav>
         <a href="#inicio">Inicio</a>
         <a href="#servicios">Servicios</a>
         <a href="#productos">Productos</a>
         <a href="#contacto">Contacto</a>
       </nav>
 
-      <a class="nav-cta" href="https://wa.me/5493513609080?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20TinchO%20y%20quer%C3%ADa%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer">Hablemos</a>
+      <a class="btn" href="https://wa.me/5493513609080?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20TinchO%20y%20quer%C3%ADa%20hacer%20una%20consulta." target="_blank" rel="noopener">
+        Hablemos
+      </a>
     </div>
   </header>
 
   <main>
     <section class="hero" id="inicio">
       <div class="container">
-        <div class="hero-content">
-          <div class="eyebrow">Soluciones tecnológicas</div>
-          <h1>Tecnología en<br><span>buenas manos.</span></h1>
-          <p>
-            Servicio técnico, asesoramiento y soluciones para que la tecnología
-            funcione como tiene que funcionar.
-          </p>
-          <a class="button" href="#servicios">Conocé lo que hacemos</a>
-          <div class="hero-note">Atención directa. Soluciones reales. Trato personal.</div>
-        </div>
+        <div class="eyebrow">TinchO · Soluciones Tecnológicas</div>
+
+        <h1>
+          Tecnología en <span>buenas manos.</span>
+        </h1>
+
+        <p>
+          Servicio técnico, soluciones informáticas y asesoramiento tecnológico.
+          Atención directa, personalizada y sin vueltas.
+        </p>
+
+        <a class="btn" href="https://wa.me/5493513609080?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20TinchO%20y%20quer%C3%ADa%20hacer%20una%20consulta." target="_blank" rel="noopener">
+          Consultame por WhatsApp
+        </a>
       </div>
     </section>
 
-    <section id="servicios">
+    <section class="section" id="servicios">
       <div class="container">
-        <div class="section-heading">
+        <div class="section-title">
           <div class="eyebrow">Qué hacemos</div>
-          <h2>Soluciones para tu <span>día a día.</span></h2>
-          <p>Te ayudamos a resolver problemas, mejorar tus equipos y aprovechar mejor la tecnología.</p>
+          <h2>Soluciones para tu <span>tecnología.</span></h2>
+          <p>
+            Te ayudamos a resolver problemas, mejorar tus equipos y aprovechar
+            mejor la tecnología.
+          </p>
         </div>
 
-        <!-- GALERÍA VISUAL -->
-        <div class="visual-grid">
-
-          <article class="visual-card">
-            <img
-              src="https://images.openai.com/static-rsc-4/040v05eMQPMAxkuS4eyLC1POCjYk6KogRnAkI-NupZhE4_ARsORWIit3ABhP5NvDnmQfTSo5gpa7pu42Bt3si6nCLg0UwV2NUuPTJ2aNHR0VMoxJh3ayZ7oIvjjVKl2m3YoM4lNVFxE7_Cp5SfNfWyfoetvXwQWLsEQX5bdwA90?purpose=inline"
-              alt="Espacio de reparación y servicio técnico de computadoras"
-              loading="lazy">
-            <div class="visual-caption">
-              <span>01 / Servicio técnico</span>
-              Reparación y mantenimiento
+        <div class="services">
+          <article class="item">
+            <img src="assets/servicio-tecnico.jpg" alt="Servicio técnico de computadoras">
+            <div class="item-content">
+              <h3>PC y Notebooks</h3>
+              <p>Diagnóstico, reparación, mantenimiento y optimización de equipos.</p>
             </div>
           </article>
 
-          <article class="visual-card">
-            <img
-              src="https://images.openai.com/static-rsc-4/xh4R-aK3wEWg87YgnVMtIDOK2QfMTZy-4-DS1mwP2MkFfRKEIUADeyTWGO4bR6OH5nEZGTMxt6q94JayBJw-paYuTKPatJogexZYa105n5V3TG564uLwzVTgJ-47iJ9gYOt4PeDsUcITNMpPybN-LqIZ5Brw77ZYuv8omlDxvHI?purpose=inline"
-              alt="Computadora moderna con iluminación y componentes"
-              loading="lazy">
-            <div class="visual-caption">
-              <span>02 / Equipos y componentes</span>
-              Tecnología y hardware
+          <article class="item">
+            <img src="assets/seguridad.jpg" alt="Sistema de cámaras de seguridad">
+            <div class="item-content">
+              <h3>Cámaras de seguridad</h3>
+              <p>Instalación y configuración de sistemas de videovigilancia.</p>
             </div>
           </article>
 
-          <article class="visual-card">
-            <img
-              src="https://images.openai.com/static-rsc-4/zacJhXg247QAaD2m6aw-an6ALuqlUkRHcbbEdTHLzmL5G28L6FPYHBWF-TRGb2wU1od8EahnC0dv7q1a-iT7_WX6a48csmjka6kJeuFwaCmwIvzpWSzWL0Pdiw-Gdbd3w32vIlhyxBeO6cufqiIuo4CiHdiDGeezQ7eLXzILcTw?purpose=inline"
-              alt="Sistema de cámaras de seguridad y vigilancia"
-              loading="lazy">
-            <div class="visual-caption">
-              <span>03 / Seguridad</span>
-              Cámaras y vigilancia
+          <article class="item">
+            <img src="assets/equipos.jpg" alt="Equipamiento tecnológico">
+            <div class="item-content">
+              <h3>Celulares</h3>
+              <p>Asesoramiento y soluciones para tus dispositivos móviles.</p>
             </div>
           </article>
 
-          <article class="visual-card">
-            <img
-              src="https://images.openai.com/static-rsc-4/JvBsWg1Z2J-JLVY7nIvs1S_LRdKL3ue2jIfBmCUkbGOJz9NvKHUtBynccVagc9a6yj4mc11rVeOnCPDK_e63TLuhdwYn3k1OFw4q7VXbRhuJPoO17yN9jCp_bl9aVwV74ZUnZX881P5UduJi1VULDvQZdLUs2iprqHNvI6D0Gbk?purpose=inline"
-              alt="Equipamiento tecnológico de redes y conectividad"
-              loading="lazy">
-            <div class="visual-caption">
-              <span>04 / Redes y conectividad</span>
-              Conexiones y Wi-Fi
+          <article class="item">
+            <img src="assets/redes.jpg" alt="Equipamiento de redes y conectividad">
+            <div class="item-content">
+              <h3>Redes y Wi-Fi</h3>
+              <p>Conectividad, configuración y soluciones para hogares y comercios.</p>
             </div>
-          </article>
-
-        </div>
-
-        <div class="services-grid">
-          <article class="service-card">
-            <div class="service-icon">⌘</div>
-            <h3>PC y Notebooks</h3>
-            <p>Servicio técnico, mantenimiento, reparación, configuración y puesta a punto.</p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">◉</div>
-            <h3>Cámaras de seguridad</h3>
-            <p>Instalación, configuración y soluciones para cuidar tus espacios.</p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">▣</div>
-            <h3>Celulares</h3>
-            <p>Asistencia y soluciones para tus dispositivos móviles.</p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">⌁</div>
-            <h3>Redes y Wi-Fi</h3>
-            <p>Conectividad, configuración y mejora de redes para hogares y comercios.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="products" id="productos">
+    <section class="section about" id="productos">
       <div class="container">
-        <div class="section-heading">
-          <div class="eyebrow">También te ayudamos a elegir</div>
-          <h2>Equipamiento y <span>productos.</span></h2>
-          <p>No se trata solamente de reparar: también podemos ayudarte a elegir la tecnología que necesitás.</p>
+        <div class="section-title">
+          <div class="eyebrow">Equipamiento</div>
+          <h2>Tecnología que <span>acompaña.</span></h2>
+          <p>
+            También te ayudo a elegir el equipo adecuado para lo que necesitás.
+          </p>
         </div>
 
-        <div class="products-grid">
-          <article class="product-card">
-            <div class="number">01 / EQUIPOS</div>
-            <h3>Computadoras y notebooks</h3>
-            <p>Equipos para trabajar, estudiar, jugar o disfrutar de la tecnología.</p>
+        <div class="products">
+          <article class="item">
+            <img src="assets/equipos.jpg" alt="Computadoras y notebooks">
+            <div class="item-content">
+              <h3>Computadoras y notebooks</h3>
+              <p>Equipos para trabajar, estudiar, jugar y disfrutar.</p>
+            </div>
           </article>
 
-          <article class="product-card">
-            <div class="number">02 / COMPONENTES</div>
-            <h3>Componentes y mejoras</h3>
-            <p>Memorias, almacenamiento, periféricos y componentes para actualizar tus equipos.</p>
+          <article class="item">
+            <img src="assets/servicio-tecnico.jpg" alt="Componentes de computación">
+            <div class="item-content">
+              <h3>Componentes y mejoras</h3>
+              <p>Memorias, discos, placas y actualizaciones para tus equipos.</p>
+            </div>
           </article>
 
-          <article class="product-card">
-            <div class="number">03 / ACCESORIOS</div>
-            <h3>Accesorios tecnológicos</h3>
-            <p>Complementos y soluciones para hacer más simple tu día a día.</p>
+          <article class="item">
+            <img src="assets/redes.jpg" alt="Accesorios tecnológicos">
+            <div class="item-content">
+              <h3>Accesorios tecnológicos</h3>
+              <p>Periféricos, conectividad y accesorios para todos los días.</p>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="nosotros">
+    <section class="section">
       <div class="container about-grid">
-        <div class="about-copy">
+        <div>
           <div class="eyebrow">La diferencia TinchO</div>
-          <h2>La tecnología es importante. <span>La confianza también.</span></h2>
+          <h2>No hablás con una empresa. <span>Hablás conmigo.</span></h2>
+
           <p>
-            Cada persona y cada necesidad son diferentes. Por eso buscamos
-            entender qué necesitás antes de ofrecerte una solución.
+            Detrás de TinchO hay una persona que escucha, entiende y busca
+            la mejor solución para cada necesidad.
           </p>
+
           <p>
-            Desde un problema con tu computadora hasta la elección de un equipo
-            nuevo, la idea es acompañarte con atención directa y explicaciones claras.
+            Mi objetivo es que recibas asesoramiento claro, atención cercana
+            y soluciones tecnológicas confiables.
           </p>
         </div>
 
-        <div class="about-highlight">
-          <div class="mark">“</div>
-          <p>No necesitás hablar con una empresa. Hablás directamente con quien va a resolver tu problema.</p>
+        <div class="highlight">
+          <strong>Tecnología en buenas manos.</strong>
+          <p>
+            Sin complicaciones, sin vueltas y con atención personalizada.
+            Porque cada problema merece una solución y cada cliente merece
+            ser escuchado.
+          </p>
         </div>
       </div>
     </section>
 
     <section class="contact" id="contacto">
       <div class="container">
-        <div class="eyebrow">Estamos para ayudarte</div>
-        <h2>¿Qué necesitás <span>resolver?</span></h2>
+        <div class="eyebrow">Estamos en contacto</div>
+        <h2>¿En qué puedo <span>ayudarte?</span></h2>
         <p>
-          Contame qué problema tenés o qué estás buscando.
-          Lo vemos juntos y encontramos la mejor solución.
+          Contame qué necesitás. Hablemos directamente y encontremos
+          juntos la mejor solución.
         </p>
-        <a class="button" href="https://wa.me/5493513609080?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20TinchO%20y%20quer%C3%ADa%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer">Contactar por WhatsApp</a>
+
+        <a class="btn" href="https://wa.me/5493513609080?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20TinchO%20y%20quer%C3%ADa%20hacer%20una%20consulta." target="_blank" rel="noopener">
+          Escribime por WhatsApp
+        </a>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="assets/logo.svg" alt="" class="footer-symbol">
-        <div><strong>TinchO</strong> · Soluciones Tecnológicas</div>
-      </div>
-      <div>Tecnología en buenas manos.</div>
+    <div class="container footer-content">
+      <div><strong>Tinch<span>O</span></strong> · Soluciones Tecnológicas</div>
+      <div>© 2026 TinchO. Tecnología en buenas manos.</div>
     </div>
   </footer>
 
 </body>
 </html>
-```
