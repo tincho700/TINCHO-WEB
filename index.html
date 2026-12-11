@@ -181,6 +181,77 @@
 
     .section-heading p { color: var(--muted); }
 
+    /* GALERÍA DE IMÁGENES */
+
+    .visual-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 38px;
+    }
+
+    .visual-card {
+      position: relative;
+      height: 220px;
+      overflow: hidden;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      isolation: isolate;
+      transition: .25s ease;
+    }
+
+    .visual-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(182,255,0,.65);
+    }
+
+    .visual-card img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      transition: transform .4s ease;
+    }
+
+    .visual-card:hover img {
+      transform: scale(1.06);
+    }
+
+    .visual-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to top,
+        rgba(5,9,6,.95) 0%,
+        rgba(5,9,6,.35) 45%,
+        transparent 100%
+      );
+      z-index: 1;
+    }
+
+    .visual-caption {
+      position: absolute;
+      z-index: 2;
+      left: 17px;
+      right: 12px;
+      bottom: 15px;
+      color: var(--white);
+      font-size: 15px;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .visual-caption span {
+      display: block;
+      color: var(--green);
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
     .services-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -341,6 +412,7 @@
 
     @media (max-width: 850px) {
       .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .visual-grid { grid-template-columns: repeat(2, 1fr); }
       .about-grid { gap: 30px; }
     }
 
@@ -379,6 +451,25 @@
 
       .services-grid, .products-grid, .about-grid {
         grid-template-columns: 1fr;
+      }
+
+      .visual-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+
+      .visual-card {
+        height: 175px;
+      }
+
+      .visual-caption {
+        left: 11px;
+        bottom: 11px;
+        font-size: 12px;
+      }
+
+      .visual-caption span {
+        font-size: 9px;
       }
 
       .about-highlight { padding: 26px; }
@@ -437,6 +528,55 @@
           <div class="eyebrow">Qué hacemos</div>
           <h2>Soluciones para tu <span>día a día.</span></h2>
           <p>Te ayudamos a resolver problemas, mejorar tus equipos y aprovechar mejor la tecnología.</p>
+        </div>
+
+        <!-- GALERÍA VISUAL -->
+        <div class="visual-grid">
+
+          <article class="visual-card">
+            <img
+              src="https://images.openai.com/static-rsc-4/040v05eMQPMAxkuS4eyLC1POCjYk6KogRnAkI-NupZhE4_ARsORWIit3ABhP5NvDnmQfTSo5gpa7pu42Bt3si6nCLg0UwV2NUuPTJ2aNHR0VMoxJh3ayZ7oIvjjVKl2m3YoM4lNVFxE7_Cp5SfNfWyfoetvXwQWLsEQX5bdwA90?purpose=inline"
+              alt="Espacio de reparación y servicio técnico de computadoras"
+              loading="lazy">
+            <div class="visual-caption">
+              <span>01 / Servicio técnico</span>
+              Reparación y mantenimiento
+            </div>
+          </article>
+
+          <article class="visual-card">
+            <img
+              src="https://images.openai.com/static-rsc-4/xh4R-aK3wEWg87YgnVMtIDOK2QfMTZy-4-DS1mwP2MkFfRKEIUADeyTWGO4bR6OH5nEZGTMxt6q94JayBJw-paYuTKPatJogexZYa105n5V3TG564uLwzVTgJ-47iJ9gYOt4PeDsUcITNMpPybN-LqIZ5Brw77ZYuv8omlDxvHI?purpose=inline"
+              alt="Computadora moderna con iluminación y componentes"
+              loading="lazy">
+            <div class="visual-caption">
+              <span>02 / Equipos y componentes</span>
+              Tecnología y hardware
+            </div>
+          </article>
+
+          <article class="visual-card">
+            <img
+              src="https://images.openai.com/static-rsc-4/zacJhXg247QAaD2m6aw-an6ALuqlUkRHcbbEdTHLzmL5G28L6FPYHBWF-TRGb2wU1od8EahnC0dv7q1a-iT7_WX6a48csmjka6kJeuFwaCmwIvzpWSzWL0Pdiw-Gdbd3w32vIlhyxBeO6cufqiIuo4CiHdiDGeezQ7eLXzILcTw?purpose=inline"
+              alt="Sistema de cámaras de seguridad y vigilancia"
+              loading="lazy">
+            <div class="visual-caption">
+              <span>03 / Seguridad</span>
+              Cámaras y vigilancia
+            </div>
+          </article>
+
+          <article class="visual-card">
+            <img
+              src="https://images.openai.com/static-rsc-4/JvBsWg1Z2J-JLVY7nIvs1S_LRdKL3ue2jIfBmCUkbGOJz9NvKHUtBynccVagc9a6yj4mc11rVeOnCPDK_e63TLuhdwYn3k1OFw4q7VXbRhuJPoO17yN9jCp_bl9aVwV74ZUnZX881P5UduJi1VULDvQZdLUs2iprqHNvI6D0Gbk?purpose=inline"
+              alt="Equipamiento tecnológico de redes y conectividad"
+              loading="lazy">
+            <div class="visual-caption">
+              <span>04 / Redes y conectividad</span>
+              Conexiones y Wi-Fi
+            </div>
+          </article>
+
         </div>
 
         <div class="services-grid">
