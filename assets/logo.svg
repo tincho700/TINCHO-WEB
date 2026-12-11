@@ -1,1 +1,36 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="Símbolo TinchO: una esfera central y tres satélites verdes">
+  <defs>
+    <radialGradient id="orb" cx="34%" cy="27%" r="74%">
+      <stop offset="0" stop-color="#f0ffc4"/>
+      <stop offset=".24" stop-color="#caff48"/>
+      <stop offset=".58" stop-color="#83c900"/>
+      <stop offset="1" stop-color="#214909"/>
+    </radialGradient>
+    <radialGradient id="core" cx="31%" cy="25%" r="76%">
+      <stop offset="0" stop-color="#f5ffd8"/>
+      <stop offset=".24" stop-color="#d5ff69"/>
+      <stop offset=".62" stop-color="#91d400"/>
+      <stop offset="1" stop-color="#28520a"/>
+    </radialGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#glow)">
+    <circle cx="110" cy="110" r="49" fill="url(#core)"/>
+    <circle cx="81.6" cy="32" r="14" fill="url(#orb)"/>
+    <circle cx="191.3" cy="124.4" r="14" fill="url(#orb)"/>
+    <circle cx="56.6" cy="173.5" r="14" fill="url(#orb)"/>
+  </g>
+  <g fill="#fff" opacity=".32">
+    <ellipse cx="96" cy="91" rx="13" ry="7" transform="rotate(-35 96 91)"/>
+    <ellipse cx="77" cy="27" rx="4" ry="2.5" transform="rotate(-35 77 27)"/>
+    <ellipse cx="187" cy="119" rx="4" ry="2.5" transform="rotate(-35 187 119)"/>
+    <ellipse cx="52" cy="168" rx="4" ry="2.5" transform="rotate(-35 52 168)"/>
+  </g>
+</svg>
